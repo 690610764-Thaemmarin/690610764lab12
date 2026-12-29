@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME:แธมมาฬิน คำมา
+# STUDENT ID: 690610764
